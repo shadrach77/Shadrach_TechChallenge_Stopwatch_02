@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  box-sizing: border-box;
+}
+
+#centering-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#stopwatch {
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background-color: rgb(11, 24, 83);
+  border-radius: 20px;
+}
+
+#title {
+  font-size: 20px;
+  color: white;
+}
+
+#time-container {
+  font-size: 90px;
+  font-weight: 600;
+  color: rgb(242, 236, 236);
+}
+
+#stopwatch-controls {
+  display: flex;
+  gap: 25px;
+}
+
+button {
+  all: unset;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  width: 140px;
+  padding: 10px 0px;
+  background-color: rgb(18, 107, 175);
+  border-radius: 20px;
+  color: white;
+}
